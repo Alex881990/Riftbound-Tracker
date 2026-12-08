@@ -31,3 +31,7 @@ Chrome-Erweiterung (Manifest V3) für das Trading Card Game Riftbound. Sie öffn
 ---
 
 Privates Projekt von Alex Sierra ([alexsierra.ch](https://alexsierra.ch)). Nicht mit Riot Games oder tcg-arena.fr verbunden.
+
+## Entstehung
+
+Entwickelt 2026 als Eigenprojekt, weil ich Riftbound selbst spiele. Im Dezember 2026 auf GitHub veröffentlicht und dabei um eine Rückgängig-Funktion ergänzt.
